@@ -5,7 +5,7 @@ GreenSquare is a Python-based GitHub Actions automation project that periodicall
 
 **GitHub repository:** https://github.com/sirikolajahnavisrividya/GreenSquare
 
-### Current technology stack
+### Current technology stack 
 - Python 3.12
 - GitHub Actions
 - Git
