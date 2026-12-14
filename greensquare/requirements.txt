@@ -1,0 +1,4 @@
+
+# GreenSquare
+# Uses Python standard library only.
+# No external dependencies required.
