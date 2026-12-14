@@ -1,0 +1,11 @@
+
+{
+  "project_name": "GreenSquare",
+  "version": "1.0.0",
+  "enabled": true,
+  "timezone": "Asia/Kolkata",
+  "schedule": "daily",
+  "activity_type": "automated_log",
+  "disclose_automation": true,
+  "hash_algorithm": "SHA-256"
+}
