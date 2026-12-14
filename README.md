@@ -1,4 +1,4 @@
-Create a professional, detailed, GitHub-ready `README.md` for my project **GreenSquare**.
+
 
 ### Project overview
 GreenSquare is a Python-based GitHub Actions automation project that periodically records automated activity in a GitHub repository. It uses scheduled workflows to update an activity log and generate SHA-256 fingerprints for log entries.
