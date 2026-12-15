@@ -4,7 +4,7 @@ name: GreenSquare Activity Scheduler
 on:
   schedule:
     # Runs daily at 12:00 AM IST (18:30 UTC)
-    - cron: "30 18 * * *"
+    - cron: "37 18 * * *"
 
   workflow_dispatch:
 
